@@ -1,0 +1,23 @@
+﻿@model MovieMVC.Models.Movie
+@{
+    ViewData["Title"] = "Chi tiết phim";
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="@Model.Image" alt="@Model.Name" class="img-fluid rounded shadow" style="max-height:500px;">
+        </div>
+        <div class="col-md-6 d-flex flex-column justify-content-center">
+            <h2 class="fw-bold mb-3">@Model.Name</h2>
+            <p><strong>Miêu tả:</strong> @Model.ShortDescription</p>
+            <p><strong>Giá:</strong> @Model.Price VNĐ</p>
+            <p><strong>Đạo diễn:</strong> @Model.Director</p>
+            <div class="d-flex gap-3 mt-4">
+                <a href="@Model.WatchLink" class="btn btn-success">Xem phim</a>
+                <a href="@Model.Trailer" target="_blank" class="btn btn-info">Xem Trailer</a>
+            </div>
+            <a href="@Url.Action("Index","Movie")" class="btn btn-secondary mt-4">Quay lại danh sách</a>
+        </div>
+    </div>
+</div>

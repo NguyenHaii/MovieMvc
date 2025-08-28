@@ -1,0 +1,6 @@
+﻿namespace MovieMvc.Views.Shared
+{
+    public class _Layout
+    {
+    }
+}
